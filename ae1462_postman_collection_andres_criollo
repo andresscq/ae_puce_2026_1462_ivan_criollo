@@ -1,0 +1,298 @@
+{
+  "info": {
+    "_postman_id": "2989c287-5ec8-4864-b84c-c2308bf716e7",
+    "name": "New Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53580219",
+    "_collection_link": "https://go.postman.co/collection/53580219-2989c287-5ec8-4864-b84c-c2308bf716e7?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "New Request",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "grant_type",
+              "value": "authorization_code",
+              "type": "text",
+              "uuid": "f9e9691c-20ec-4d01-8076-1a83b2a70f2d"
+            },
+            {
+              "key": "client_id",
+              "value": "3gv2oqe4niko3s47srn1kitsk6",
+              "type": "text",
+              "uuid": "92807aa9-78e0-4d95-8b87-e607dd05b163"
+            },
+            {
+              "key": "client_secret",
+              "value": "14qdd388f1j6fge52el3l5r2ouvcg5sperlno3701t2jj1chgeiu",
+              "type": "text",
+              "uuid": "4e029329-fe69-4f86-8cb3-dda51693dc2d"
+            },
+            {
+              "key": "code",
+              "value": "3ed27b3f-9686-497e-bc93-4bb4e7a05439",
+              "type": "text",
+              "uuid": "766db25f-769b-4b26-a83e-9451dd633e1d"
+            },
+            {
+              "key": "redirect_uri",
+              "value": "https://d84l1y8p4kdic.cloudfront.net",
+              "type": "text",
+              "uuid": "98c71a5c-6946-413e-9620-24cdcdcb0445"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://us-east-1yzwnali2a.auth.us-east-1.amazoncognito.com/oauth2/token",
+          "protocol": "https",
+          "host": [
+            "us-east-1yzwnali2a",
+            "auth",
+            "us-east-1",
+            "amazoncognito",
+            "com"
+          ],
+          "path": [
+            "oauth2",
+            "token"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "cartelera_eventos",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/events",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "events"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "detalle_evento",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/events/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "events",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "crear evento",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJraWQiOiJqMldPV1dNeGpuZzFWRGtwcW5lOUJ1aWtyd2ZiSGptdVJaOUhyNVNlL2g4PSIsImFsZyI6IlJTMjU2In0.eyJzdWIiOiI0NGQ4YjRmOC1hMDIxLTcwZTYtZjE2ZS1lNzcwODBmYTgyNGYiLCJpc3MiOiJodHRwczovL2NvZ25pdG8taWRwLnVzLWVhc3QtMS5hbWF6b25hd3MuY29tL3VzLWVhc3QtMV95endOQUxJMkEiLCJ2ZXJzaW9uIjoyLCJjbGllbnRfaWQiOiIzZ3Yyb3FlNG5pa28zczQ3c3JuMWtpdHNrNiIsIm9yaWdpbl9qdGkiOiI0NDEwODQ3Ny1lY2JiLTQ5NDQtOTc0ZC1jNWMzYmEyMDQ3Y2UiLCJ0b2tlbl91c2UiOiJhY2Nlc3MiLCJzY29wZSI6InBob25lIG9wZW5pZCBlbWFpbCIsImF1dGhfdGltZSI6MTc4MzE0MjIxNSwiZXhwIjoxNzgzMTQ1ODE1LCJpYXQiOjE3ODMxNDIyMTUsImp0aSI6IjgwM2UxNzgyLWYwNWEtNGY1ZS1iMDMxLTU3OWE5NWY2MWY5OSIsInVzZXJuYW1lIjoiNDRkOGI0ZjgtYTAyMS03MGU2LWYxNmUtZTc3MDgwZmE4MjRmIn0.BC5mnkBpxCAxhjBHIfitVQ7wbz1qYJfyZDVd2O-LpOIigSYKljnsSItpN4AmYRyu87I12s-pOXLfFlM2aQKYy7X31N7lCtJd56bW1D-EiLKkrZzV_h2iYA-VLAddHZ_a6RlH03guICtGMcaKLtHLUSlTr6iXCAJLLqwjQBUCuQvyjW0147eGo7NhQw1D2AFUKyr6oiLPUtGjH1IwU9jGj-T1V783WUk_RpXL2GVr5JJA_geCKXKuBBl-RFvGT0hjmkLT5PcVfQoS2fBtPEPrhg3qr0023qbP018pYZNOFXBCpOGBMt0SJaolf_tiC5FETIn9LpO02qO34nmSYs_aPA",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Concierto Teleton 2026\",\r\n  \"venue\": \"Coliseo General Rumiñahui\",\r\n  \"totalTickets\": 50\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/events",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "events"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "crear asistente",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJraWQiOiJqMldPV1dNeGpuZzFWRGtwcW5lOUJ1aWtyd2ZiSGptdVJaOUhyNVNlL2g4PSIsImFsZyI6IlJTMjU2In0.eyJzdWIiOiI0NGQ4YjRmOC1hMDIxLTcwZTYtZjE2ZS1lNzcwODBmYTgyNGYiLCJpc3MiOiJodHRwczovL2NvZ25pdG8taWRwLnVzLWVhc3QtMS5hbWF6b25hd3MuY29tL3VzLWVhc3QtMV95endOQUxJMkEiLCJ2ZXJzaW9uIjoyLCJjbGllbnRfaWQiOiIzZ3Yyb3FlNG5pa28zczQ3c3JuMWtpdHNrNiIsIm9yaWdpbl9qdGkiOiI0NDEwODQ3Ny1lY2JiLTQ5NDQtOTc0ZC1jNWMzYmEyMDQ3Y2UiLCJ0b2tlbl91c2UiOiJhY2Nlc3MiLCJzY29wZSI6InBob25lIG9wZW5pZCBlbWFpbCIsImF1dGhfdGltZSI6MTc4MzE0MjIxNSwiZXhwIjoxNzgzMTQ1ODE1LCJpYXQiOjE3ODMxNDIyMTUsImp0aSI6IjgwM2UxNzgyLWYwNWEtNGY1ZS1iMDMxLTU3OWE5NWY2MWY5OSIsInVzZXJuYW1lIjoiNDRkOGI0ZjgtYTAyMS03MGU2LWYxNmUtZTc3MDgwZmE4MjRmIn0.BC5mnkBpxCAxhjBHIfitVQ7wbz1qYJfyZDVd2O-LpOIigSYKljnsSItpN4AmYRyu87I12s-pOXLfFlM2aQKYy7X31N7lCtJd56bW1D-EiLKkrZzV_h2iYA-VLAddHZ_a6RlH03guICtGMcaKLtHLUSlTr6iXCAJLLqwjQBUCuQvyjW0147eGo7NhQw1D2AFUKyr6oiLPUtGjH1IwU9jGj-T1V783WUk_RpXL2GVr5JJA_geCKXKuBBl-RFvGT0hjmkLT5PcVfQoS2fBtPEPrhg3qr0023qbP018pYZNOFXBCpOGBMt0SJaolf_tiC5FETIn9LpO02qO34nmSYs_aPA",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Andrés SCQ\",\r\n  \"email\": \"andres@pucetec.edu.ec\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/attendees",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "attendees"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "reservar entrada",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJraWQiOiJqMldPV1dNeGpuZzFWRGtwcW5lOUJ1aWtyd2ZiSGptdVJaOUhyNVNlL2g4PSIsImFsZyI6IlJTMjU2In0.eyJzdWIiOiI0NGQ4YjRmOC1hMDIxLTcwZTYtZjE2ZS1lNzcwODBmYTgyNGYiLCJpc3MiOiJodHRwczovL2NvZ25pdG8taWRwLnVzLWVhc3QtMS5hbWF6b25hd3MuY29tL3VzLWVhc3QtMV95endOQUxJMkEiLCJ2ZXJzaW9uIjoyLCJjbGllbnRfaWQiOiIzZ3Yyb3FlNG5pa28zczQ3c3JuMWtpdHNrNiIsIm9yaWdpbl9qdGkiOiI0NDEwODQ3Ny1lY2JiLTQ5NDQtOTc0ZC1jNWMzYmEyMDQ3Y2UiLCJ0b2tlbl91c2UiOiJhY2Nlc3MiLCJzY29wZSI6InBob25lIG9wZW5pZCBlbWFpbCIsImF1dGhfdGltZSI6MTc4MzE0MjIxNSwiZXhwIjoxNzgzMTQ1ODE1LCJpYXQiOjE3ODMxNDIyMTUsImp0aSI6IjgwM2UxNzgyLWYwNWEtNGY1ZS1iMDMxLTU3OWE5NWY2MWY5OSIsInVzZXJuYW1lIjoiNDRkOGI0ZjgtYTAyMS03MGU2LWYxNmUtZTc3MDgwZmE4MjRmIn0.BC5mnkBpxCAxhjBHIfitVQ7wbz1qYJfyZDVd2O-LpOIigSYKljnsSItpN4AmYRyu87I12s-pOXLfFlM2aQKYy7X31N7lCtJd56bW1D-EiLKkrZzV_h2iYA-VLAddHZ_a6RlH03guICtGMcaKLtHLUSlTr6iXCAJLLqwjQBUCuQvyjW0147eGo7NhQw1D2AFUKyr6oiLPUtGjH1IwU9jGj-T1V783WUk_RpXL2GVr5JJA_geCKXKuBBl-RFvGT0hjmkLT5PcVfQoS2fBtPEPrhg3qr0023qbP018pYZNOFXBCpOGBMt0SJaolf_tiC5FETIn9LpO02qO34nmSYs_aPA",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"attendeeId\": 1,\r\n  \"eventId\": 1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/reservations",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "reservations"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "cancelar reserva",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJraWQiOiJqMldPV1dNeGpuZzFWRGtwcW5lOUJ1aWtyd2ZiSGptdVJaOUhyNVNlL2g4PSIsImFsZyI6IlJTMjU2In0.eyJzdWIiOiI0NGQ4YjRmOC1hMDIxLTcwZTYtZjE2ZS1lNzcwODBmYTgyNGYiLCJpc3MiOiJodHRwczovL2NvZ25pdG8taWRwLnVzLWVhc3QtMS5hbWF6b25hd3MuY29tL3VzLWVhc3QtMV95endOQUxJMkEiLCJ2ZXJzaW9uIjoyLCJjbGllbnRfaWQiOiIzZ3Yyb3FlNG5pa28zczQ3c3JuMWtpdHNrNiIsIm9yaWdpbl9qdGkiOiI0NDEwODQ3Ny1lY2JiLTQ5NDQtOTc0ZC1jNWMzYmEyMDQ3Y2UiLCJ0b2tlbl91c2UiOiJhY2Nlc3MiLCJzY29wZSI6InBob25lIG9wZW5pZCBlbWFpbCIsImF1dGhfdGltZSI6MTc4MzE0MjIxNSwiZXhwIjoxNzgzMTQ1ODE1LCJpYXQiOjE3ODMxNDIyMTUsImp0aSI6IjgwM2UxNzgyLWYwNWEtNGY1ZS1iMDMxLTU3OWE5NWY2MWY5OSIsInVzZXJuYW1lIjoiNDRkOGI0ZjgtYTAyMS03MGU2LWYxNmUtZTc3MDgwZmE4MjRmIn0.BC5mnkBpxCAxhjBHIfitVQ7wbz1qYJfyZDVd2O-LpOIigSYKljnsSItpN4AmYRyu87I12s-pOXLfFlM2aQKYy7X31N7lCtJd56bW1D-EiLKkrZzV_h2iYA-VLAddHZ_a6RlH03guICtGMcaKLtHLUSlTr6iXCAJLLqwjQBUCuQvyjW0147eGo7NhQw1D2AFUKyr6oiLPUtGjH1IwU9jGj-T1V783WUk_RpXL2GVr5JJA_geCKXKuBBl-RFvGT0hjmkLT5PcVfQoS2fBtPEPrhg3qr0023qbP018pYZNOFXBCpOGBMt0SJaolf_tiC5FETIn9LpO02qO34nmSYs_aPA",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/reservations/1/cancel",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "reservations",
+            "1",
+            "cancel"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "listar reservas",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJraWQiOiJqMldPV1dNeGpuZzFWRGtwcW5lOUJ1aWtyd2ZiSGptdVJaOUhyNVNlL2g4PSIsImFsZyI6IlJTMjU2In0.eyJzdWIiOiI0NGQ4YjRmOC1hMDIxLTcwZTYtZjE2ZS1lNzcwODBmYTgyNGYiLCJpc3MiOiJodHRwczovL2NvZ25pdG8taWRwLnVzLWVhc3QtMS5hbWF6b25hd3MuY29tL3VzLWVhc3QtMV95endOQUxJMkEiLCJ2ZXJzaW9uIjoyLCJjbGllbnRfaWQiOiIzZ3Yyb3FlNG5pa28zczQ3c3JuMWtpdHNrNiIsIm9yaWdpbl9qdGkiOiI0NDEwODQ3Ny1lY2JiLTQ5NDQtOTc0ZC1jNWMzYmEyMDQ3Y2UiLCJ0b2tlbl91c2UiOiJhY2Nlc3MiLCJzY29wZSI6InBob25lIG9wZW5pZCBlbWFpbCIsImF1dGhfdGltZSI6MTc4MzE0MjIxNSwiZXhwIjoxNzgzMTQ1ODE1LCJpYXQiOjE3ODMxNDIyMTUsImp0aSI6IjgwM2UxNzgyLWYwNWEtNGY1ZS1iMDMxLTU3OWE5NWY2MWY5OSIsInVzZXJuYW1lIjoiNDRkOGI0ZjgtYTAyMS03MGU2LWYxNmUtZTc3MDgwZmE4MjRmIn0.BC5mnkBpxCAxhjBHIfitVQ7wbz1qYJfyZDVd2O-LpOIigSYKljnsSItpN4AmYRyu87I12s-pOXLfFlM2aQKYy7X31N7lCtJd56bW1D-EiLKkrZzV_h2iYA-VLAddHZ_a6RlH03guICtGMcaKLtHLUSlTr6iXCAJLLqwjQBUCuQvyjW0147eGo7NhQw1D2AFUKyr6oiLPUtGjH1IwU9jGj-T1V783WUk_RpXL2GVr5JJA_geCKXKuBBl-RFvGT0hjmkLT5PcVfQoS2fBtPEPrhg3qr0023qbP018pYZNOFXBCpOGBMt0SJaolf_tiC5FETIn9LpO02qO34nmSYs_aPA",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/reservations",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "reservations"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

@@ -17,7 +17,9 @@ class SecurityConfig {
             .sessionManagement { it.sessionCreationPolicy(SessionCreationPolicy.STATELESS) }
             .authorizeHttpRequests { auth ->
                 auth
+                    // Public: read-only access to the events catalog.
                     .requestMatchers(HttpMethod.GET, "/api/events", "/api/events/**").permitAll()
+                    // Everything else (creating events, attendees, reservations...) requires a token.
                     .anyRequest().authenticated()
             }
             .oauth2ResourceServer { oauth2 -> oauth2.jwt { } }
